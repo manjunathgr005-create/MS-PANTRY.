@@ -1,14 +1,14 @@
 :root {
-  --bg-cream: #e8e3d9;
-  --surface: #fcfbf8;
-  --surface-alt: #dfd8cc;
-  --primary: #1f4d3a;
-  --primary-hover: #173b2c;
-  --primary-soft: #e1ebe5;
+  --bg-cream: #eef2f6;
+  --surface: #ffffff;
+  --surface-alt: #e2e8f0;
+  --primary: #1e3a5f;
+  --primary-hover: #162c48;
+  --primary-soft: #e3ebf4;
   --accent-amber: #d97706;
-  --border: #cfc7b8;
-  --text-main: #1c1b18;
-  --text-muted: #555e59;
+  --border: #cbd5e1;
+  --text-main: #0f172a;
+  --text-muted: #475569;
   --veg-green: #1e7e34;
   --amber-bg: #fef3c7;
   --amber-text: #92400e;
@@ -93,8 +93,8 @@ textarea:focus-visible {
   top: 0;
   z-index: 100;
   background-color: var(--primary);
-  color: #fcfbf8;
-  border-bottom: 1px solid #163a2b;
+  color: #ffffff;
+  border-bottom: 1px solid #162c48;
 }
 
 .header-inner {
@@ -145,7 +145,7 @@ textarea:focus-visible {
 
 .brand-subtitle {
   font-size: 0.78rem;
-  color: #d6e5dd;
+  color: #cbd5e1;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -171,7 +171,7 @@ textarea:focus-visible {
   border-radius: var(--radius-sm);
   font-size: 0.88rem;
   font-weight: 600;
-  color: #f6f4ef;
+  color: #e2e8f0;
   white-space: nowrap;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
@@ -206,8 +206,8 @@ textarea:focus-visible {
   padding: 0 0.45rem;
   border-radius: 999px;
   background-color: var(--accent-amber);
-  border: 1px solid rgba(28, 27, 24, 0.2);
-  color: #1c1b18;
+  border: 1px solid rgba(15, 23, 42, 0.22);
+  color: #0f172a;
   font-size: 0.75rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
@@ -340,8 +340,8 @@ input[name="items[]"]:checked {
 
 /* Break Rush Guide Card */
 .rush-card {
-  background-color: #e1ebe5;
-  border: 1px solid #bfd1c7;
+  background-color: #e3ebf4;
+  border: 1px solid #bfd0e2;
   border-radius: var(--radius-lg);
   padding: 1.1rem;
   box-shadow: var(--shadow-md);
@@ -354,7 +354,7 @@ input[name="items[]"]:checked {
   gap: 0.6rem;
   margin-bottom: 0.75rem;
   padding-bottom: 0.6rem;
-  border-bottom: 1px solid #c3d5cb;
+  border-bottom: 1px solid #c5d4e4;
 }
 
 .rush-card-header h2 {
@@ -1312,15 +1312,15 @@ body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .c
 }
 
 #xerox {
-  background-color: #f3ece0;
+  background-color: #f8fafc;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
 
 /* Footer */
 .site-footer {
-  background-color: #1c1b18;
-  color: #e8e3d9;
+  background-color: #0f172a;
+  color: #e2e8f0;
   padding: 1.85rem 0 1.1rem;
 }
 
@@ -1352,13 +1352,13 @@ body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .c
 
 .footer-sub {
   font-size: 0.82rem;
-  color: #c7dad0;
+  color: #94a3b8;
   margin-bottom: 0;
 }
 
 .footer-copy {
   font-size: 0.9rem;
-  color: #d6e5dd;
+  color: #cbd5e1;
   max-width: 42ch;
   margin-bottom: 0;
 }
@@ -1373,7 +1373,7 @@ body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .c
   font-style: normal;
   font-size: 0.9rem;
   line-height: 1.7;
-  color: #d6e5dd;
+  color: #cbd5e1;
 }
 
 .timings-list {
@@ -1390,14 +1390,14 @@ body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .c
   display: flex;
   justify-content: space-between;
   gap: 1rem;
-  color: #d6e5dd;
+  color: #cbd5e1;
 }
 
 .footer-bottom {
   padding-top: 1.25rem;
   text-align: center;
   font-size: 0.83rem;
-  color: #c7dad0;
+  color: #94a3b8;
 }
 
 .footer-bottom p {
