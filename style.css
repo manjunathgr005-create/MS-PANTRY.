@@ -31,6 +31,15 @@ html {
   scroll-behavior: smooth;
 }
 
+#top,
+#menu,
+#specials,
+#xerox,
+#preorder,
+#timings {
+  scroll-margin-top: 76px;
+}
+
 body {
   display: flex;
   flex-direction: column;
@@ -194,12 +203,13 @@ textarea:focus-visible {
   justify-content: center;
   min-width: 22px;
   height: 22px;
-  padding: 0 0.4rem;
+  padding: 0 0.42rem;
   border-radius: 999px;
   background-color: var(--accent-amber);
-  color: #ffffff;
+  color: #1c1b18;
   font-size: 0.75rem;
-  font-weight: 700;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
   line-height: 1;
 }
 
@@ -602,6 +612,7 @@ input[name="items[]"]:checked {
 
 .menu-card h3 {
   font-size: 1.05rem;
+  line-height: 1.25;
   margin-bottom: 0.35rem;
 }
 
@@ -615,22 +626,40 @@ input[name="items[]"]:checked {
 .card-meta {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: 0.5rem;
   padding-top: 0.65rem;
   border-top: 1px solid var(--border);
 }
 
 .prep-time {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--text-muted);
   font-weight: 500;
+  margin-right: auto;
+  line-height: 1;
+  white-space: nowrap;
 }
 
 .price {
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
   color: var(--primary);
+  white-space: nowrap;
+}
+
+body:has(#item-masala-dosa:checked) .menu-card:has(label[for="item-masala-dosa"]),
+body:has(#item-idli-vada:checked) .menu-card:has(label[for="item-idli-vada"]),
+body:has(#item-veg-puff:checked) .menu-card:has(label[for="item-veg-puff"]),
+body:has(#item-samosa-chaat:checked) .menu-card:has(label[for="item-samosa-chaat"]),
+body:has(#item-veg-grilled-sandwich:checked) .menu-card:has(label[for="item-veg-grilled-sandwich"]),
+body:has(#item-filter-coffee:checked) .menu-card:has(label[for="item-filter-coffee"]),
+body:has(#item-ginger-tea:checked) .menu-card:has(label[for="item-ginger-tea"]),
+body:has(#item-badam-milk:checked) .menu-card:has(label[for="item-badam-milk"]) {
+  background-color: var(--primary-soft);
+  border-color: var(--primary);
+  box-shadow: inset 3px 0 0 var(--primary), var(--shadow-sm);
 }
 
 .cart-btn {
@@ -1376,6 +1405,15 @@ body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .c
 
 /* Responsive Breakpoint */
 @media (max-width: 768px) {
+  #top,
+  #menu,
+  #specials,
+  #xerox,
+  #preorder,
+  #timings {
+    scroll-margin-top: 108px;
+  }
+
   .container {
     width: min(1140px, 100% - 1.5rem);
   }
@@ -1440,6 +1478,10 @@ body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .c
 
   .prep-time {
     display: none;
+  }
+
+  .price {
+    margin-right: auto;
   }
 
   .hero-grid,
@@ -1604,6 +1646,27 @@ body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .c
   #xerox {
     background-color: #ffffff !important;
     box-shadow: none !important;
+    border-color: #cccccc;
+  }
+
+  .token-section {
+    padding: 0;
+  }
+
+  .token-card {
+    max-width: 100%;
+    padding: 1.25rem;
+    border: 1px solid #222222;
+  }
+
+  .token-header {
+    border-bottom-color: #222222;
+  }
+
+  .token-meta-box,
+  .status-badge {
+    background-color: #ffffff !important;
+    color: #000000 !important;
     border-color: #cccccc;
   }
 
