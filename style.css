@@ -203,6 +203,23 @@ textarea:focus-visible {
   line-height: 1;
 }
 
+.sr-only-cart-group {
+  position: relative;
+}
+
+.sr-only-cart-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
 .cart-badge::after {
   content: counter(cart);
 }
@@ -1013,6 +1030,68 @@ body:has(#xerox-custom-walkin:checked) label[for="xerox-custom-walkin"].cart-btn
 
 .order-item-row:hover {
   border-color: var(--primary);
+}
+
+.custom-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px;
+  height: 17px;
+  border: 2px solid var(--border);
+  border-radius: 4px;
+  background-color: var(--surface);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+body:has(#item-masala-dosa:checked) .order-item-row:has(label[for="item-masala-dosa"]),
+body:has(#item-idli-vada:checked) .order-item-row:has(label[for="item-idli-vada"]),
+body:has(#item-veg-puff:checked) .order-item-row:has(label[for="item-veg-puff"]),
+body:has(#item-samosa-chaat:checked) .order-item-row:has(label[for="item-samosa-chaat"]),
+body:has(#item-veg-grilled-sandwich:checked) .order-item-row:has(label[for="item-veg-grilled-sandwich"]),
+body:has(#item-filter-coffee:checked) .order-item-row:has(label[for="item-filter-coffee"]),
+body:has(#item-ginger-tea:checked) .order-item-row:has(label[for="item-ginger-tea"]),
+body:has(#item-badam-milk:checked) .order-item-row:has(label[for="item-badam-milk"]),
+body:has(#item-bisi-bele-bath:checked) .order-item-row:has(label[for="item-bisi-bele-bath"]),
+body:has(#item-south-indian-meals:checked) .order-item-row:has(label[for="item-south-indian-meals"]),
+body:has(#item-paneer-fried-rice:checked) .order-item-row:has(label[for="item-paneer-fried-rice"]) {
+  background-color: var(--primary-soft);
+  border-color: var(--primary);
+  box-shadow: inset 3px 0 0 var(--primary);
+}
+
+body:has(#item-masala-dosa:checked) label[for="item-masala-dosa"] .custom-check,
+body:has(#item-idli-vada:checked) label[for="item-idli-vada"] .custom-check,
+body:has(#item-veg-puff:checked) label[for="item-veg-puff"] .custom-check,
+body:has(#item-samosa-chaat:checked) label[for="item-samosa-chaat"] .custom-check,
+body:has(#item-veg-grilled-sandwich:checked) label[for="item-veg-grilled-sandwich"] .custom-check,
+body:has(#item-filter-coffee:checked) label[for="item-filter-coffee"] .custom-check,
+body:has(#item-ginger-tea:checked) label[for="item-ginger-tea"] .custom-check,
+body:has(#item-badam-milk:checked) label[for="item-badam-milk"] .custom-check,
+body:has(#item-bisi-bele-bath:checked) label[for="item-bisi-bele-bath"] .custom-check,
+body:has(#item-south-indian-meals:checked) label[for="item-south-indian-meals"] .custom-check,
+body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .custom-check {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+body:has(#item-masala-dosa:checked) label[for="item-masala-dosa"] .custom-check::after,
+body:has(#item-idli-vada:checked) label[for="item-idli-vada"] .custom-check::after,
+body:has(#item-veg-puff:checked) label[for="item-veg-puff"] .custom-check::after,
+body:has(#item-samosa-chaat:checked) label[for="item-samosa-chaat"] .custom-check::after,
+body:has(#item-veg-grilled-sandwich:checked) label[for="item-veg-grilled-sandwich"] .custom-check::after,
+body:has(#item-filter-coffee:checked) label[for="item-filter-coffee"] .custom-check::after,
+body:has(#item-ginger-tea:checked) label[for="item-ginger-tea"] .custom-check::after,
+body:has(#item-badam-milk:checked) label[for="item-badam-milk"] .custom-check::after,
+body:has(#item-bisi-bele-bath:checked) label[for="item-bisi-bele-bath"] .custom-check::after,
+body:has(#item-south-indian-meals:checked) label[for="item-south-indian-meals"] .custom-check::after,
+body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .custom-check::after {
+  content: "\2713";
 }
 
 .order-item-row:has(input[type="checkbox"]:checked) {

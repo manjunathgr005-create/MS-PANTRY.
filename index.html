@@ -394,7 +394,20 @@
           </ul>
         </div>
 
-        <form class="preorder-form" action="token.html" method="get">
+        <form id="preorder-form" class="preorder-form" action="token.html" method="get">
+          <div class="sr-only-cart-group" aria-hidden="true">
+            <input type="checkbox" id="item-masala-dosa" name="items[]" value="masala-dosa" form="preorder-form" class="sr-only-cart-input">
+            <input type="checkbox" id="item-idli-vada" name="items[]" value="idli-vada" form="preorder-form" class="sr-only-cart-input">
+            <input type="checkbox" id="item-veg-puff" name="items[]" value="veg-puff" form="preorder-form" class="sr-only-cart-input">
+            <input type="checkbox" id="item-samosa-chaat" name="items[]" value="samosa-chaat" form="preorder-form" class="sr-only-cart-input">
+            <input type="checkbox" id="item-veg-grilled-sandwich" name="items[]" value="veg-grilled-sandwich" form="preorder-form" class="sr-only-cart-input">
+            <input type="checkbox" id="item-filter-coffee" name="items[]" value="filter-coffee" form="preorder-form" class="sr-only-cart-input">
+            <input type="checkbox" id="item-ginger-tea" name="items[]" value="ginger-tea" form="preorder-form" class="sr-only-cart-input">
+            <input type="checkbox" id="item-badam-milk" name="items[]" value="badam-milk" form="preorder-form" class="sr-only-cart-input">
+            <input type="checkbox" id="item-bisi-bele-bath" name="items[]" value="bisi-bele-bath" form="preorder-form" class="sr-only-cart-input">
+            <input type="checkbox" id="item-south-indian-meals" name="items[]" value="south-indian-meals" form="preorder-form" class="sr-only-cart-input">
+            <input type="checkbox" id="item-paneer-fried-rice" name="items[]" value="paneer-fried-rice" form="preorder-form" class="sr-only-cart-input">
+          </div>
           <div class="form-row">
             <div class="form-group">
               <label for="student-name">Name</label>
@@ -484,7 +497,7 @@
               <div class="order-items-list">
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-masala-dosa">
-                    <input type="checkbox" id="item-masala-dosa" name="items[]" value="masala-dosa">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">Masala Dosa</span>
                     <span class="order-item-price">₹50</span>
@@ -497,7 +510,7 @@
 
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-idli-vada">
-                    <input type="checkbox" id="item-idli-vada" name="items[]" value="idli-vada">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">Idli Vada</span>
                     <span class="order-item-price">₹45</span>
@@ -515,7 +528,7 @@
               <div class="order-items-list">
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-veg-puff">
-                    <input type="checkbox" id="item-veg-puff" name="items[]" value="veg-puff">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">Veg Puff</span>
                     <span class="order-item-price">₹25</span>
@@ -528,7 +541,7 @@
 
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-samosa-chaat">
-                    <input type="checkbox" id="item-samosa-chaat" name="items[]" value="samosa-chaat">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">Samosa Chaat</span>
                     <span class="order-item-price">₹40</span>
@@ -541,7 +554,7 @@
 
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-veg-grilled-sandwich">
-                    <input type="checkbox" id="item-veg-grilled-sandwich" name="items[]" value="veg-grilled-sandwich">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">Veg Grilled Sandwich</span>
                     <span class="order-item-price">₹55</span>
@@ -559,7 +572,7 @@
               <div class="order-items-list">
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-filter-coffee">
-                    <input type="checkbox" id="item-filter-coffee" name="items[]" value="filter-coffee">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">Filter Coffee</span>
                     <span class="order-item-price">₹20</span>
@@ -572,7 +585,7 @@
 
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-ginger-tea">
-                    <input type="checkbox" id="item-ginger-tea" name="items[]" value="ginger-tea">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">Ginger Tea</span>
                     <span class="order-item-price">₹18</span>
@@ -585,7 +598,7 @@
 
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-badam-milk">
-                    <input type="checkbox" id="item-badam-milk" name="items[]" value="badam-milk">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">Badam Milk</span>
                     <span class="order-item-price">₹30</span>
@@ -603,7 +616,7 @@
               <div class="order-items-list">
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-bisi-bele-bath">
-                    <input type="checkbox" id="item-bisi-bele-bath" name="items[]" value="bisi-bele-bath">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">Bisi Bele Bath</span>
                     <span class="order-item-price">₹65</span>
@@ -616,7 +629,7 @@
 
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-south-indian-meals">
-                    <input type="checkbox" id="item-south-indian-meals" name="items[]" value="south-indian-meals">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">South Indian Meals</span>
                     <span class="order-item-price">₹85</span>
@@ -629,7 +642,7 @@
 
                 <div class="order-item-row">
                   <label class="order-item-check" for="item-paneer-fried-rice">
-                    <input type="checkbox" id="item-paneer-fried-rice" name="items[]" value="paneer-fried-rice">
+                    <span class="custom-check" aria-hidden="true"></span>
                     <span class="veg-dot" aria-hidden="true"></span>
                     <span class="order-item-name">Paneer Fried Rice</span>
                     <span class="order-item-price">₹90</span>
