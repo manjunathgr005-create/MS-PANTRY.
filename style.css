@@ -203,9 +203,10 @@ textarea:focus-visible {
   justify-content: center;
   min-width: 22px;
   height: 22px;
-  padding: 0 0.42rem;
+  padding: 0 0.45rem;
   border-radius: 999px;
   background-color: var(--accent-amber);
+  border: 1px solid rgba(28, 27, 24, 0.2);
   color: #1c1b18;
   font-size: 0.75rem;
   font-weight: 800;
@@ -659,7 +660,7 @@ body:has(#item-ginger-tea:checked) .menu-card:has(label[for="item-ginger-tea"]),
 body:has(#item-badam-milk:checked) .menu-card:has(label[for="item-badam-milk"]) {
   background-color: var(--primary-soft);
   border-color: var(--primary);
-  box-shadow: inset 3px 0 0 var(--primary), var(--shadow-sm);
+  box-shadow: inset 3px 0 0 var(--primary), inset 0 2px 0 var(--primary), var(--shadow-sm);
 }
 
 .cart-btn {
@@ -1538,6 +1539,7 @@ body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .c
   margin-inline: auto;
   background-color: var(--surface);
   border: 1px solid var(--border);
+  border-top: 4px solid var(--primary);
   border-radius: var(--radius-lg);
   padding: 2rem;
   box-shadow: var(--shadow-md);
@@ -1557,6 +1559,8 @@ body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .c
 .token-number {
   font-size: 1.85rem;
   font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
   color: var(--primary);
   line-height: 1.1;
   margin-bottom: 0.25rem;
@@ -1604,6 +1608,66 @@ body:has(#item-paneer-fried-rice:checked) label[for="item-paneer-fried-rice"] .c
 
   .token-meta-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Pure-CSS Motion (No-Preference Only) */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .hero-content {
+    animation: fadeUp 0.38s ease-out both;
+  }
+
+  .rush-card {
+    animation: fadeUp 0.42s ease-out 0.08s both;
+  }
+
+  .menu-card {
+    animation: fadeUp 0.36s ease-out both;
+  }
+
+  .menu-card:nth-child(2) { animation-delay: 0.03s; }
+  .menu-card:nth-child(3) { animation-delay: 0.06s; }
+  .menu-card:nth-child(4) { animation-delay: 0.09s; }
+  .menu-card:nth-child(5) { animation-delay: 0.12s; }
+  .menu-card:nth-child(6) { animation-delay: 0.15s; }
+  .menu-card:nth-child(7) { animation-delay: 0.18s; }
+  .menu-card:nth-child(8) { animation-delay: 0.21s; }
+
+  .btn,
+  .cart-btn,
+  .filter-tab,
+  .cart-badge {
+    transition: transform 0.18s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+
+  .btn:active,
+  .cart-btn:active,
+  .filter-tab:active {
+    transform: scale(0.97);
+  }
+
+  .nav-cart-link:hover .cart-badge {
+    transform: scale(1.08);
+  }
+
+  .nav-cart-link:active .cart-badge {
+    transform: scale(0.95);
+  }
+
+  .order-drawer[open] .order-items-fieldset,
+  .order-drawer[open] .table-card {
+    animation: fadeUp 0.24s ease-out;
   }
 }
 
